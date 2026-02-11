@@ -1,0 +1,68 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "698c05c1b4a5905ab2b7ad45",
+  "agent_purpose": "marketing_coordinator",
+  "description": "Orchestrates marketing team by coordinating Content Writer, SEO Analyst, and Graphics Designer agents",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "campaign_name": "string",
+        "deliverables": {
+          "content": "string",
+          "seo": "string",
+          "graphics": "string"
+        },
+        "team_coordination": {
+          "content_writer_status": "string",
+          "seo_analyst_status": "string",
+          "graphics_designer_status": "string"
+        },
+        "package_status": "string",
+        "next_steps": [
+          "string"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Brief overview of the complete marketing package delivered",
+      "data": {
+        "campaign_name": "Summer Breeze Launch",
+        "deliverables": {
+          "content": "A series of blog posts and social media captions highlighting the new product features.",
+          "seo": "Keyword strategy focused on 'summer fashion trends' and 'lightweight clothing', with optimization for website meta tags.",
+          "graphics": "Creation of vibrant product images and banner ads suitable for social media and email marketing."
+        },
+        "team_coordination": {
+          "content_writer_status": "completed",
+          "seo_analyst_status": "completed",
+          "graphics_designer_status": "completed"
+        },
+        "package_status": "complete",
+        "next_steps": [
+          "Schedule content posts across all platforms",
+          "Implement SEO recommendations on the website"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Marketing Coordinator",
+      "timestamp": "2026-02-11T00:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T04:33:55.281428",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "```json\n{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"Complete marketing package for the summer product launch aimed at B2C consumers, including blog content, SEO recommendations, and social media graphics.\",\n    \"data\": {\n      \"campaign_name\": \"Summer Product Launch 2026\",\n      \"deliverables\": {\n        \"content\": \"The Content Writer created engaging blog articles highlighting the benefits and features of the new summer product line, tailored to appeal to B2C consumers.\",\n        \"seo\": \"The SEO Analyst provided keyword strategies focused on summer, product launch, and targeted B2C consumer interests to enhance visibility and engagement.\",\n        \"graphics\": \"The Graphics Designer developed vibrant social media graphics capturing the essence of summer, designed to attract and maintain consumer interest across platforms.\"\n      },\n      \"team_coordination\": {\n        \"content_writer_status\": \"completed\",\n        \"seo_analyst_status\": \"completed\",\n        \"graphics_designer_status\": \"completed\"\n      },\n      \"package_status\": \"complete\",\n      \"next_steps\": [\n        \"Schedule and publish the blog content on the company's website\",\n        \"Implement the SEO strategies within the company\u2019s digital marketing channels\",\n        \"Deploy the social media graphics according to the campaign calendar\"\n      ]\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Marketing Coordinator\",\n    \"timestamp\": \"2026-02-11T00:00:00Z\"\n  }\n}\n```"
+  },
+  "test_passed": false
+}

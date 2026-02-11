@@ -1,0 +1,64 @@
+{
+  "workflow_name": "Marketing Team AI Platform",
+  "pattern": "manager-subagent",
+  "status": "completed",
+  "agents": {
+    "manager": {
+      "agent_id": "698c05c1b4a5905ab2b7ad45",
+      "agent_name": "Marketing Coordinator",
+      "agent_role": "Marketing Team Coordinator and Project Manager",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "top_p": 1,
+      "status": "created",
+      "response_schema": "response_schemas/marketing_coordinator_response.json",
+      "managed_agents": [
+        "698c05684fb88fac8d90faf9",
+        "698c057d4fb88fac8d90fafa",
+        "698c0593b9de56aec2b46d82"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "698c05684fb88fac8d90faf9",
+        "agent_name": "Content Writer Agent",
+        "agent_role": "Expert Marketing Content Writer",
+        "provider": "OpenAI",
+        "model": "gpt-4o",
+        "temperature": 0.7,
+        "top_p": 0.95,
+        "status": "created",
+        "response_schema": "response_schemas/content_writer_agent_response.json"
+      },
+      {
+        "agent_id": "698c057d4fb88fac8d90fafa",
+        "agent_name": "SEO Analyst Agent",
+        "agent_role": "Expert SEO Analyst and Content Optimizer",
+        "provider": "Perplexity",
+        "model": "sonar-reasoning-pro",
+        "temperature": 0.2,
+        "top_p": 1,
+        "status": "created",
+        "response_schema": "response_schemas/seo_analyst_agent_response.json"
+      },
+      {
+        "agent_id": "698c0593b9de56aec2b46d82",
+        "agent_name": "Graphics Designer Agent",
+        "agent_role": "Expert Marketing Graphics Designer",
+        "provider": "OpenAI",
+        "model": "gpt-4o",
+        "temperature": 0.5,
+        "top_p": 1,
+        "status": "created",
+        "response_schema": "response_schemas/graphics_designer_agent_response.json",
+        "image_output_config": {
+          "model": "gemini/gemini-3-pro-image-preview",
+          "credential_id": "lyzr_google"
+        }
+      }
+    ]
+  },
+  "created_at": "2026-02-11T00:00:00Z",
+  "updated_at": "2026-02-11T00:00:00Z"
+}

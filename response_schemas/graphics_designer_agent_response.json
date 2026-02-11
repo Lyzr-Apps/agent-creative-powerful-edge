@@ -1,0 +1,45 @@
+{
+  "agent_name": "Graphics Designer Agent",
+  "agent_id": "698c0593b9de56aec2b46d82",
+  "agent_purpose": "graphics_designer",
+  "description": "Generates marketing visuals with AI-powered image generation",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Graphics Designer Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": "2026-02-11T04:33:57.180053",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "\"I've created a vibrant social media graphic for the eco-friendly product launch. The design features a modern and clean layout with a gradient background that transitions from soft green to earthy brown tones, symbolizing nature and sustainability. Bold, sans-serif typography highlights the product's eco-friendly features, and subtle leaf and earth imagery are incorporated to emphasize the environmental theme. The 1080x1080px square format is optimized for Instagram, ensuring clarity and impact. The color palette aligns with the product's eco-conscious and natural brand identity.\"![Eco-friendly Product Launch Graphic](module_outputs.artifact_files[0].url)"
+  },
+  "test_passed": false
+}

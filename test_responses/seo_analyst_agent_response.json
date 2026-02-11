@@ -1,0 +1,69 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "698c057d4fb88fac8d90fafa",
+  "test_input": "Analyze SEO optimization for a blog post about sustainable living. Provide keyword recommendations, meta description, and optimization score.",
+  "response": {
+    "status": "success",
+    "result": {
+      "summary": "Comprehensive SEO analysis for a blog post about sustainable living, focusing on keyword recommendations, meta descriptions, and overall optimization strategies.",
+      "data": {
+        "primary_keywords": [
+          "sustainable living",
+          "eco-friendly lifestyle"
+        ],
+        "secondary_keywords": [
+          "green living tips",
+          "sustainability practices"
+        ],
+        "meta_description": "Discover actionable tips for sustainable living and embrace an eco-friendly lifestyle with our comprehensive guide. Start making a difference today!",
+        "meta_title": "Ultimate Guide to Sustainable Living: Tips & Practices",
+        "heading_structure": {
+          "h1": "Sustainable Living: Embrace a Greener Lifestyle",
+          "h2": [
+            "What is Sustainable Living?",
+            "Benefits of Eco-Friendly Practices"
+          ],
+          "h3": [
+            "Top Tips for Sustainable Living",
+            "Common Misconceptions about Sustainability"
+          ]
+        },
+        "keyword_density": {
+          "target_keyword": "2.5%",
+          "recommendations": "Ensure 'sustainable living' appears in the introduction, at least one subheading, and the conclusion for optimal impact."
+        },
+        "seo_score": 90,
+        "optimization_tips": [
+          "Incorporate images with alt tags featuring secondary keywords.",
+          "Use internal links to related articles on sustainability.",
+          "Engage readers with actionable content and a clear call to action."
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "SEO Analyst Agent",
+      "timestamp": "2023-10-07T12:00:00Z"
+    }
+  },
+  "field_types": {
+    "response.status": "string",
+    "response.result.summary": "string",
+    "response.result.data.primary_keywords": "array",
+    "response.result.data.secondary_keywords": "array",
+    "response.result.data.meta_description": "string",
+    "response.result.data.meta_title": "string",
+    "response.result.data.heading_structure": "object",
+    "response.result.data.heading_structure.h1": "string",
+    "response.result.data.heading_structure.h2": "array",
+    "response.result.data.heading_structure.h3": "array",
+    "response.result.data.keyword_density": "object",
+    "response.result.data.keyword_density.target_keyword": "string",
+    "response.result.data.keyword_density.recommendations": "string",
+    "response.result.data.seo_score": "number",
+    "response.result.data.optimization_tips": "array",
+    "response.metadata.agent_name": "string",
+    "response.metadata.timestamp": "string"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-11T00:00:00Z"
+}

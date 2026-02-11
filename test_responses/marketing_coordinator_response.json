@@ -1,0 +1,15 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "698c05c1b4a5905ab2b7ad45",
+  "test_input": "Create a complete marketing package for a summer product launch targeting B2C consumers. We need blog content, SEO optimization, and social media graphics.",
+  "response": {
+    "raw_text": "Here is the complete marketing package for the summer product launch targeting B2C consumers. This package includes blog content, SEO optimization recommendations, and social media graphics strategies.\n\n**Summary of Deliverables:**\n- **Content:** The blog post introduces a new summer product line to B2C consumers, showcasing features and aligning with a seasonal theme to engage potential customers.\n- **SEO:** Optimized content recommendations focusing on trending keywords for the summer and ensuring high visibility in search results.\n- **Graphics:** Social media graphics designed to capture attention with vibrant, summer-themed visuals that align with the product's branding.\n\n**Team Coordination:**\n- Content Writer Status: Completed\n- SEO Analyst Status: Completed\n- Graphics Designer Status: Completed\n\n**Package Status:** Complete\n\n**Next Steps:**\n1. Publish the blog post on the corporate website.\n2. Integrate SEO recommendations into the website content.\n3. Deploy social media graphics across all platforms.\n\nThe complete details can be accessed in the [Summer Product Launch Marketing Package](sandbox:/efa9415c-8687-43e4-a3aa-ae1105609e90)."
+  },
+  "field_types": {
+    "response.raw_text": "string"
+  },
+  "status": "failed",
+  "error": "Response is not valid JSON - agent returned plain text instead of structured JSON",
+  "timestamp": "2026-02-11T00:00:00Z",
+  "notes": "Marketing Coordinator (manager agent) returned text output instead of JSON. Expected {status, result, metadata} format."
+}

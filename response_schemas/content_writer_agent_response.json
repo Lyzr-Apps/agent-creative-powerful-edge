@@ -1,0 +1,67 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "698c05684fb88fac8d90faf9",
+  "agent_purpose": "content_writer",
+  "description": "Creates compelling marketing copy including blog posts, social media content, email campaigns, and ad copy",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "content_type": "string",
+        "headline": "string",
+        "body": "string",
+        "call_to_action": "string",
+        "tone": "string",
+        "target_audience": "string",
+        "word_count": "number"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "An engaging and inspiring blog post introducing the new eco-friendly water bottle to environmentally conscious millennials.",
+      "data": {
+        "content_type": "blog_post",
+        "headline": "Meet Your New Favorite Eco-Friendly Water Bottle!",
+        "body": "Hello, planet lovers! Are you ready to take a small step that makes a big difference? Introducing our revolutionary eco-friendly water bottle designed especially for conscious millennials who want to make every sip count. Whether you're heading to the gym, the office, or embarking on a weekend adventure, this bottle is your perfect companion. Made from 100% recycled materials, it keeps your water cold for up to 24 hours, or your tea hot and comforting for up to 12 hours.\n\nNot only are you reducing plastic waste with each refill, but you're also supporting a brand committed to sustainability\u2014right down to our eco-friendly packaging. Feel good, do good, and inspire others to join you on this green journey. Let\u2019s hydrate responsibly and make a real impact together!\n\nJoin the movement today and start turning the tide towards a greener future, one bottle at a time. Stay refreshed, and stay inspired!",
+        "call_to_action": "Discover your eco-friendly bottle now!",
+        "tone": "Friendly and inspiring",
+        "target_audience": "Environmentally conscious millennials",
+        "word_count": 182
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Writer Agent",
+      "timestamp": "2023-11-29T13:26:02Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T04:31:34.002837",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "An engaging and inspiring blog post introducing the new eco-friendly water bottle to environmentally conscious millennials.",
+      "data": {
+        "content_type": "blog_post",
+        "headline": "Meet Your New Favorite Eco-Friendly Water Bottle!",
+        "body": "Hello, planet lovers! Are you ready to take a small step that makes a big difference? Introducing our revolutionary eco-friendly water bottle designed especially for conscious millennials who want to make every sip count. Whether you're heading to the gym, the office, or embarking on a weekend adventure, this bottle is your perfect companion. Made from 100% recycled materials, it keeps your water cold for up to 24 hours, or your tea hot and comforting for up to 12 hours.\n\nNot only are you reducing plastic waste with each refill, but you're also supporting a brand committed to sustainability\u2014right down to our eco-friendly packaging. Feel good, do good, and inspire others to join you on this green journey. Let\u2019s hydrate responsibly and make a real impact together!\n\nJoin the movement today and start turning the tide towards a greener future, one bottle at a time. Stay refreshed, and stay inspired!",
+        "call_to_action": "Discover your eco-friendly bottle now!",
+        "tone": "Friendly and inspiring",
+        "target_audience": "Environmentally conscious millennials",
+        "word_count": 182
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Writer Agent",
+      "timestamp": "2023-11-29T13:26:02Z"
+    }
+  },
+  "test_passed": true
+}

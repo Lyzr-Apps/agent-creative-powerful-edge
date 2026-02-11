@@ -1,0 +1,133 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "698c057d4fb88fac8d90fafa",
+  "agent_purpose": "seo_analyst",
+  "description": "Performs keyword research, analyzes content for SEO optimization, and provides optimization recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "primary_keywords": [
+          "string"
+        ],
+        "secondary_keywords": [
+          "string"
+        ],
+        "meta_description": "string",
+        "meta_title": "string",
+        "heading_structure": {
+          "h1": "string",
+          "h2": [
+            "string"
+          ],
+          "h3": [
+            "string"
+          ]
+        },
+        "keyword_density": {
+          "target_keyword": "string",
+          "recommendations": "string"
+        },
+        "seo_score": "number",
+        "optimization_tips": [
+          "string"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Comprehensive SEO analysis for a blog post about sustainable living, focusing on keyword recommendations, meta descriptions, and overall optimization strategies.",
+      "data": {
+        "primary_keywords": [
+          "sustainable living",
+          "eco-friendly lifestyle"
+        ],
+        "secondary_keywords": [
+          "green living tips",
+          "sustainability practices"
+        ],
+        "meta_description": "Discover actionable tips for sustainable living and embrace an eco-friendly lifestyle with our comprehensive guide. Start making a difference today!",
+        "meta_title": "Ultimate Guide to Sustainable Living: Tips & Practices",
+        "heading_structure": {
+          "h1": "Sustainable Living: Embrace a Greener Lifestyle",
+          "h2": [
+            "What is Sustainable Living?",
+            "Benefits of Eco-Friendly Practices"
+          ],
+          "h3": [
+            "Top Tips for Sustainable Living",
+            "Common Misconceptions about Sustainability"
+          ]
+        },
+        "keyword_density": {
+          "target_keyword": "2.5%",
+          "recommendations": "Ensure 'sustainable living' appears in the introduction, at least one subheading, and the conclusion for optimal impact."
+        },
+        "seo_score": 90,
+        "optimization_tips": [
+          "Incorporate images with alt tags featuring secondary keywords.",
+          "Use internal links to related articles on sustainability.",
+          "Engage readers with actionable content and a clear call to action."
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "SEO Analyst Agent",
+      "timestamp": "2023-10-07T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T04:31:40.261440",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Comprehensive SEO analysis for a blog post about sustainable living, focusing on keyword recommendations, meta descriptions, and overall optimization strategies.",
+      "data": {
+        "primary_keywords": [
+          "sustainable living",
+          "eco-friendly lifestyle"
+        ],
+        "secondary_keywords": [
+          "green living tips",
+          "sustainability practices"
+        ],
+        "meta_description": "Discover actionable tips for sustainable living and embrace an eco-friendly lifestyle with our comprehensive guide. Start making a difference today!",
+        "meta_title": "Ultimate Guide to Sustainable Living: Tips & Practices",
+        "heading_structure": {
+          "h1": "Sustainable Living: Embrace a Greener Lifestyle",
+          "h2": [
+            "What is Sustainable Living?",
+            "Benefits of Eco-Friendly Practices"
+          ],
+          "h3": [
+            "Top Tips for Sustainable Living",
+            "Common Misconceptions about Sustainability"
+          ]
+        },
+        "keyword_density": {
+          "target_keyword": "2.5%",
+          "recommendations": "Ensure 'sustainable living' appears in the introduction, at least one subheading, and the conclusion for optimal impact."
+        },
+        "seo_score": 90,
+        "optimization_tips": [
+          "Incorporate images with alt tags featuring secondary keywords.",
+          "Use internal links to related articles on sustainability.",
+          "Engage readers with actionable content and a clear call to action."
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "SEO Analyst Agent",
+      "timestamp": "2023-10-07T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}
